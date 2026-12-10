@@ -1,5 +1,8 @@
 # Control Island for PocketJS
 
+> [!WARNING]
+> This project has been archived and is no longer maintained. I'll get back to this later.
+
 A clean-room PocketJS 0.6 + Vue Vapor adaptation of AIRI's `stage-tamagotchi`
 Control Island. It preserves the 40×40 control geometry,
 three-button persistent rail, 3×3 expanded grid, account row, focus tooltips,
